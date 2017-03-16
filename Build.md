@@ -13,6 +13,7 @@ Remove all the temp, target directories
 
 # Build
 - cd to **ROOT**\src\lib\scala
+- update version number in build.sbt **version := "1.4.1"**
 - sbt package ( builds all the modules, refer to **ROOT**\src\lib\scala\build.sbt for more info
 - cd to **ROOT**\build
 - run slate-copy (copyies all the jars to **ROOT**\build\lib\{RELEASE}
