@@ -16,5 +16,7 @@ Remove all the temp, target directories
 - update version number in build.sbt **version := "1.4.1"**
 - sbt package ( builds all the modules, refer to **ROOT**\src\lib\scala\build.sbt for more info
 - cd to **ROOT**\build
-- run slate-copy (copyies all the jars to **ROOT**\build\lib\{RELEASE}
+- edit slatekit-package.bat and match the version to the one you set in build.sbt
+- edit **ROOT**\doc\README.md and update release notes and version
+- run slatekit-package.bat (packages the release into **ROOT**\build\lib\{RELEASE} )
 
