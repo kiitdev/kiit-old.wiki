@@ -1,5 +1,8 @@
-# Root
-- assume **ROOT** = c:\dev\slatekit
+# SETUP
+- assume Java 8 is installed
+- assume Scala 2.11 is installed
+- assume Sbt 0.13.x is installed
+- assume source **ROOT** = c:\dev\slatekit 
 
 # Clean
 Remove all the temp, target directories
@@ -11,4 +14,6 @@ Remove all the temp, target directories
 # Build
 - cd to **ROOT**\src\lib\scala
 - sbt package ( builds all the modules, refer to **ROOT**\src\lib\scala\build.sbt for more info
-- 
+- cd to **ROOT**\build
+- run slate-copy (copyies all the jars to **ROOT**\build\lib\{RELEASE}
+
