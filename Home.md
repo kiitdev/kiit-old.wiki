@@ -1,3 +1,3 @@
 Welcome to the slatekit wiki!
 
-More info coming soon.
+Check out www.slatekit.com for docs
