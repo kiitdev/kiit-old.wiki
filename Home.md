@@ -10,7 +10,7 @@
 # Build
 Refer to http://www.slatekit.com/kotlin-setup.html for more info on compiling
 
-1. Open terminal and cd to `\src\lib\kotlin` 
+1. Open terminal and cd to `/src/lib/kotlin` 
 2. Clean the build first **gradle clean**
 3. Upgrade the version number in `build.gradle`
 4. Build using gradle **gradle build**
@@ -26,9 +26,11 @@ Gradle unit-tests automation is not yet ready. The tests have be to run using In
 # Package
 This is similar to the build steps. Open terminal to `root/src/lib/kotlin`
 1. Build the project **gradle build**
-2. Copy all the jars via **gradle copyJars**
+2. Copy all the jars via **gradle copyJars** ( all jars copied to dist folder )
 3. Run script to package project as a zip file with binaries and examples
-4. Run 
+4. Cd to `root/build`
+5. Update slatekit-package-kotlin.sh and change version number e.g. `VERSION=0.9.9`
+6. On terminal run `./slatekit-package-kotlin.sh`
 
 
 # Deploy
