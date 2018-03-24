@@ -31,7 +31,7 @@ This is similar to the build steps. Open terminal to `root/src/lib/kotlin`
 4. Cd to `root/build`
 5. Update slatekit-package-kotlin.sh and change version number e.g. `VERSION=0.9.9`
 6. On terminal run `./slatekit-package-kotlin.sh`
-
+7. Compress the folder in releases as a zip file e.g. `slatekit_v_0_9_9.zip`
 
 # Deploy
 Use bintray to upload the jars/poms. Gradle automation is not yet setup
@@ -53,3 +53,13 @@ This is not needed, but docs are here just in case )
 6. Upload the pom file
 7. Do same for the other 6 projects
 
+# Release
+Drafting a new release involves a few various steps in git, dropbox, bintray and updating the website
+
+1. Deploy the binaries to bintray ( refer to section deploy above )
+2. Package the project for distribution ( sample apps, binaries etc ) - refer to package
+3. Upload the compressed zipped release file to dropbox ( in public folder )
+4. Share the dropbox link ( create link/copy it for link in webpage below )
+5. Update the slatekit website in branch **gh-pages**
+6. Update the webpage **releases.html** and add a new entry 
+7. Finally, create a release in git
