@@ -24,9 +24,10 @@ import slatekit.common.results.ResultFuncs.ok
 |step|url|notes|
 |:--|:-- |:-- |
 |Add to examples | [slatekit.examples](https://github.com/code-helix/slatekit/tree/master/src/lib/kotlin/slatekit-examples/src/main/kotlin/slatekit/examples)| setup the doc tags
+|Add to doc tools | [Doc Entry](https://github.com/code-helix/slatekit/blob/master/src/lib/kotlin/slatekit-tools/src/main/kotlin/slatekit/tools/docs/DocService.kt) | make sure to setup the fields correctly
+| generate docs | [Run API](https://github.com/code-helix/slatekit/blob/master/src/lib/kotlin/slatekit-tools/src/main/kotlin/slatekit/tools/docs/DocApi.kt) | Run project and command generateAll ( refer to file )
+| Copy files | [site src](https://github.com/code-helix/slatekit/tree/gh-pages/src) | Copy generated markdown files to slate kit **root** ( for jekyll ) folder in **gh-pages** branch and also to **src** ( for backup ) 
+| Run Jekyll | [Jekyll](https://jekyllrb.com/) | Run jekyll in the root **gh-pages** folder via `jekyll build`
+| Copy html | - The html files are generated in the **_site** folder. Copy the html file(s) back into the root folder
+| Commit | - | Commit the new / updated html files in the root folder back to git
 
-Setup the doc tags
-Update Doc tools in slatekit.tools to include the new example
-Generate docs
-Add links to new component on site
-Get icon
