@@ -1,5 +1,12 @@
+# Overview
+The docs are generated using the a combination of the following:
+1. Example file ( Kotlin code )
+2. Xml comment tags ( in Kotlin code ) to designate sections
+3. A Doc tool ( internally develop app )
+4. Jekyll ( static site generator )
 
-# Doc tags
+
+# Tags
 The examples have xml document tags that serve as place holders for beginning and ending of various sections.
 These sections are parsed out using the doc tool and a markdown file is generated. The markdown file is is then processed by the static site generator ( Jekyll ) to generate the docs using an html theme
 
