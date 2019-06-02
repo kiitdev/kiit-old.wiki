@@ -23,6 +23,7 @@
 2. server config as server settings
 3. e.g. context, settings, etc.
 4. note: having a settings, context, etc will be convenient if wrapping ktor which is not what the goal is as the code generator will generate ktor code.
+5. note: perhaps a hybrid ? generate a ServerKtor ( with settings, context ) ?
 
 
 
