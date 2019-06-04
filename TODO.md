@@ -1,6 +1,7 @@
 # Entities
-1. easier converters to/from
-2. test posgres sql
+1. save does not give back finalEntity 
+2. easier converters to/from
+3. test posgres sql
 
 # CLI
 1. general cleanup and generator
