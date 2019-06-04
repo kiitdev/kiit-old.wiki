@@ -1,5 +1,6 @@
 # Entities
 1. easier converters to/from
+2. test posgres sql
 
 # CLI
 1. general cleanup and generator
@@ -9,6 +10,7 @@
 1. sealed trait for various items
 2. roles constant for None
 3. clean up converters
+4. customize logs
 
 # Workers
 1. Switch over to using CoRoutines
