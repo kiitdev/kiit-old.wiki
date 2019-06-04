@@ -10,4 +10,6 @@
 2. roles constant for None
 3. clean up converters
 
-
+# Workers
+1. Switch over to using CoRoutines
+2. Use Multi-Channel for queues
