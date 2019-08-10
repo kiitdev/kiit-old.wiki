@@ -9,6 +9,7 @@
 
 # Build
 Refer to http://www.slatekit.com/kotlin-setup.html for more info on compiling
+**NOTE** This will also deploy to bintray
 
 1. Open terminal and cd to `/src/lib/kotlin` 
 2. Upgrade the version number in `version.txt`
