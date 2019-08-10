@@ -11,9 +11,8 @@
 Refer to http://www.slatekit.com/kotlin-setup.html for more info on compiling
 
 1. Open terminal and cd to `/src/lib/kotlin` 
-2. Clean the build first **gradle clean**
-3. Upgrade the version number in `build.gradle`
-4. Build using gradle **gradle build**
+2. Upgrade the version number in `version.txt`
+3. Run bash script `build-all.sh` to build all projects
 
 # Test
 Gradle unit-tests automation is not yet ready. The tests have be to run using IntellJ 
