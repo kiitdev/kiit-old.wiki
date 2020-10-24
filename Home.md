@@ -1,6 +1,7 @@
 # Source
 - Library located at `root/src/lib/kotlin`
 - Tests located at `root/src/lib/kotlin/slatekit-tests`
+- Move master -> main https://stevenmortimer.com/5-steps-to-change-github-default-branch-from-master-to-main/
 
 # Setup
 1. Ensure you have gradle 3.5	**gradle --version**
