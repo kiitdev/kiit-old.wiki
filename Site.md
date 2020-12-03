@@ -17,6 +17,9 @@ cd src/hugo/slatekit-v3
 hugo serve -D 
 
 # Go to http://localhost:1313/
+
+# Generate site
+hugo
 ```
 
 # Notes
