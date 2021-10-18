@@ -12,9 +12,11 @@
 Refer to http://www.slatekit.com/kotlin-setup.html for more info on compiling
 **NOTE** This will also deploy to bintray
 
-1. Open terminal and cd to `/src/lib/kotlin` 
-2. Upgrade the version number in `version.txt`
-3. Run bash script `build-all.sh` to build all projects
+1. Upgrade the version number in `/src/lib/kotlin/version.txt`
+2. Upgrade the version number in `/src/ext/kotlin/version.txt`
+3. Upgrade the version number in `/src/ext/kotlin/version.txt`
+4. Open terminal and go to `/src/lib/kotlin/`
+5. Run bash script `./build-all.sh` to build all projects
 
 # Test
 Gradle unit-tests automation is not yet ready. The tests have be to run using IntellJ 
@@ -24,15 +26,6 @@ Gradle unit-tests automation is not yet ready. The tests have be to run using In
 3. About ~350 tests should pass
 4. There may be 4 failures - to fix soon
 
-# Package
-This is similar to the build steps. Open terminal to `root/src/lib/kotlin`
-1. Build the project **gradle build**
-2. Copy all the jars via **gradle copyJars** ( all jars copied to dist folder )
-3. Run script to package project as a zip file with binaries and examples
-4. Cd to `root/build`
-5. Update slatekit-package-kotlin.sh and change version number e.g. `VERSION=0.9.9`
-6. On terminal run `./slatekit-package-kotlin.sh`
-7. Compress the folder in releases as a zip file e.g. `slatekit_v_0_9_9.zip`
 
 # Deploy
 Use bintray to upload the jars/poms. Gradle automation is not yet setup
