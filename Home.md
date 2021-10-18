@@ -14,7 +14,7 @@ Refer to http://www.slatekit.com/kotlin-setup.html for more info on compiling
 
 1. Upgrade the version number in `/src/lib/kotlin/version.txt`
 2. Upgrade the version number in `/src/ext/kotlin/version.txt`
-3. Upgrade the version number in `/src/ext/kotlin/version.txt`
+3. Ensure following env ( if it exists ) is set to binary `export SLATEKIT_PROJECT_MODE=binary`
 4. Open terminal and go to `/src/lib/kotlin/`
 5. Run bash script `./build-all.sh` to build all projects
 
