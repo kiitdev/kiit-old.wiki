@@ -7,6 +7,7 @@ The projects are set up to be built via binary references to artifacts ( e.g. sl
 - Open intellij main project from `root/src/lib/kotlin/slatekit`
 - Search replace `version "$kotlin_version"` with `//version "$kotlin_version"` ( commented out )
 - Only enable `version "$kotlin_version"` in build.gradle for the main slatekit project.
+- Comment out the **jar** task in the main slatekit build.gradle file
 - Tests located at `root/src/lib/kotlin/slatekit-tests`
 
 # Notes
