@@ -1,6 +1,15 @@
-# Source
-- Library located at `root/src/lib/kotlin`
+
+# Sources
+The projects are set up to be built via binary references to artifacts ( e.g. slatekit-app depends on slatekit-common ) via an package/artifact reference from github packages. However, this approach loads all sub-projects as sources so any changes in one sub-project can be easily tested in another sub-project in the same multi-project solution without publishing artifacts.
+
+- Root source code is at `root/src/lib/kotlin`
+- Set **env variable** `SLATEKIT_PROJECT_MODE=sources` to 
+- Open intellij main project from `root/src/lib/kotlin/slatekit`
+- Search replace `version "$kotlin_version"` with `//version "$kotlin_version"` ( commented out )
+- Only enable `version "$kotlin_version"` in build.gradle for the main slatekit project.
 - Tests located at `root/src/lib/kotlin/slatekit-tests`
+
+# Notes
 - Move master -> main https://stevenmortimer.com/5-steps-to-change-github-default-branch-from-master-to-main/
 
 # Setup
