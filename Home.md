@@ -58,6 +58,9 @@ This is not needed, but docs are here just in case )
 7. Do same for the other 6 projects
 
 # Release
+```bash
+gh release create v2.11.1 --generate-notes
+```
 Drafting a new release involves a few various steps in git, dropbox, bintray and updating the website
 
 1. Deploy the binaries to bintray ( refer to section deploy above )
