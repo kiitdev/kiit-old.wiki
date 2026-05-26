@@ -25,8 +25,8 @@ Sample JSON representation, which can be used as ApiError response.
 Logical heirarchy and relationship of the status types.
 
 1. Status = Passed | Failed
-2. Passed = Succeeded | Pending
-3. Failed = Denied | Ignored | Invalid | Errored | Unknown
+2. Passed = Succeeded | Pending | Filtered | Ignored
+3. Failed = Denied | Invalid | Errored | Unknown
 
 ```mermaid
 graph TD
