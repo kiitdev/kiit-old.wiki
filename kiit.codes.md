@@ -122,9 +122,10 @@ https://cosmo.wundergraph.com/4f7ac3fd/staging/graph/main/schema?category=interf
 | Status | `Passed`    | Parent | Parent of successes            |
 | Passed | `Succeeded` | Child  | Successful operation           |
 | Passed | `Pending`   | Child  | Pending processing             |
+| Passed | `Filtered`  | Child  | Filtered from processing       |
+| Passed | `Ignored`   | Child  | Processed but ignored          |
 | Status | `Failed`    | Parent | Parent for any failure         |
 | Failed | `Denied`    | Child  | Security related               |
-| Failed | `Ignored`   | Child  | Safely ignored                 |
 | Failed | `Invalid`   | Child  | Invalid data                   |
 | Failed | `Errored`   | Child  | Failure of known business rule |
 | Failed | `Unknown`   | Child  | Unhandled failure              |
