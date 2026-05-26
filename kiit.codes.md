@@ -34,9 +34,10 @@ graph TD
     classDef passedNode    fill:#86efac,stroke:#16a34a,color:#14532d,font-weight:bold
     classDef succeededNode fill:#22c55e,stroke:#15803d,color:#ffffff,font-weight:bold
     classDef pendingNode   fill:#fde047,stroke:#ca8a04,color:#713f12,font-weight:bold
+    classDef filteredNode  fill:#9ca3af,stroke:#6b7280,color:#ffffff,font-weight:bold
+    classDef ignoredNode   fill:#9ca3af,stroke:#6b7280,color:#ffffff,font-weight:bold
     classDef failedNode    fill:#fca5a5,stroke:#f87171,color:#7f1d1d,font-weight:bold
     classDef deniedNode    fill:#111827,stroke:#000000,color:#ffffff,font-weight:bold
-    classDef ignoredNode   fill:#9ca3af,stroke:#6b7280,color:#ffffff,font-weight:bold
     classDef invalidNode   fill:#f97316,stroke:#c2410c,color:#ffffff,font-weight:bold
     classDef erroredNode   fill:#dc2626,stroke:#b91c1c,color:#ffffff,font-weight:bold
     classDef unknownNode   fill:#7f1d1d,stroke:#450a0a,color:#ffffff,font-weight:bold
@@ -48,9 +49,11 @@ graph TD
 
     Succeeded["Succeeded<br/>type: succeeded"]
     Pending["Pending<br/>type: pending"]
+    Filtered["Filtered<br/>type: filtered"]
+    Ignored["Ignored<br/>type: ignored"]
+    
 
     Denied["Denied<br/>type: denied"]
-    Ignored["Ignored<br/>type: ignored"]
     Invalid["Invalid<br/>type: invalid"]
     Errored["Errored<br/>type: errored"]
     Unknown["Unknown<br/>type: unknown"]
@@ -59,8 +62,9 @@ graph TD
     Status --> Failed
     Passed --> Succeeded
     Passed --> Pending
+    Passed --> Filtered
+    Passed --> Ignored
     Failed --> Denied
-    Failed --> Ignored
     Failed --> Invalid
     Failed --> Errored
     Failed --> Unknown
